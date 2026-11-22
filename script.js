@@ -4644,7 +4644,7 @@ function renderSelectedHabitPreview(key,habits=activeHabitsOn(key).filter(habit=
     return;
   }
 
-  habits.slice(0,4).forEach(habit=>{
+  habits.forEach(habit=>{
     const progress=habitProgress(habit.id,key);
     const achieved=Object.values(state.habitLogs).filter(log=>log.habitId===habit.id&&Number(log.progress)>0).length;
     const target=Number(habit.targetCount||0);
